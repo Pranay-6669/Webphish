@@ -1,0 +1,27 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python execution caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+.gemini/
+.agents/
+
+# Temporary directories and local scratchpads
+scratch/
+
+# OS-specific files
+Thumbs.db
+.DS_Store
